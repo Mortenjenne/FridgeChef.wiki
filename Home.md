@@ -1,5 +1,6 @@
 
 FridgeChef - Your personal kitchen assistent
+
 FridgeChef is an application designed to help users manage their fridge and ingredient storage. With FridgeChef, users can:
 
 Track ingredients in their fridge
