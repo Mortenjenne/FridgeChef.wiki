@@ -1,5 +1,4 @@
 # Functional Demands for Recipe and Grocery List App
-### A Guidance Document for the Development Team
 
 Introducing an easy-to-use recipe and grocery list app designed to simplify meal planning and shopping. Users can input their ingredients, find matching recipes, and get a grocery list for missing items. The app also includes features like dietary preference filters and saving favorite recipes, all while offering a smooth user experience.
 
